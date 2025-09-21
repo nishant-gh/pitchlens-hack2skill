@@ -1,0 +1,11 @@
+USER REQUEST:
+[USER_PROMPT]
+
+INSTRUCTIONS FOR THIS ANALYSIS:
+Please analyze the uploaded files with specific focus on the user's request above. Ensure your response directly addresses what the user is asking for while leveraging all relevant information from the provided documents.
+
+ANALYSIS SCOPE:
+- Review all uploaded files thoroughly
+- Extract relevant information that relates to the user's request
+- Identify connections and patterns across different documents
+- Provide insights that specifically answer the user's question or fulfill their request

@@ -1,0 +1,119 @@
+Delivered-To: demot0300@gmail.com
+Received: by 2002:a05:7110:1016:b0:272:c463:749f with SMTP id
+ y22csp1065618gey;
+        Sun, 21 Sep 2025 01:49:37 -0700 (PDT)
+X-Received: by 2002:a05:6a20:938e:b0:248:4d59:93dc with SMTP id
+ adf61e73a8af0-2927405f1d4mr12448214637.55.1758444576859;
+        Sun, 21 Sep 2025 01:49:36 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1758444576; cv=none;
+        d=google.com; s=arc-20240605;
+        b=OL5kx860QMj9x47v3DkmZJa/s5agpLh/AweEEVPPE3LDIkkeTQw5XqA3pJ6U5RlUwi
+         Io46xrnMaTWf5vc1FEp08E9JZnZoeWt3JOujK5VmV5LOwb8OXJNyM6aI27YKFKXqi57g
+         Ys9h3qwSk06AM+fE42GX6DBA86rPIkDYbR99t8GNQ1gnMTJGp1iqJYcN2XJzTEcZnma0
+         PVP4g83lDAZWwWcZO7Htil4zX4ZP415AUTmxq9J17L986u1UJ893IFqLH2w+In6Uh569
+         Pq3kQfEMcvhwA1GufZnWG/4hAZlPsTyWK7MSV7xHzGlngXqkaxgvibEWaSAxPMsteesJ
+         GoUw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=GU1x+Il1+avrkzyAd53DGqD/7cFtBvsyYy6jI7Kwdb4=;
+        fh=iLk15BYLKXqw52SezoikHyROp/6mB7fM9uUDq9kdInk=;
+        b=Pq9AFnjbn6Cfuv9nPu88/nshtDrVMO4XIrGKTzNIEUxjDb1oy2HDlC9n59Gas6hySJ
+         +Gsn3e66+uRmNFs/JqIT5eUO6rYcUijnj3idZbXMVXHfQywa9n9cGJfQ7ZdVYZlb+XFN
+         vcwCjwRWO37l/2mQWsQiGmVreqdyfv+sa+2jqhnZKC3CHwlqAnMy/EF8J+m95BmnHHkl
+         NUJVSPVVCWZoDJ2VWkDx38S2go35IJ7gIGyIIm7A+2k95HfGhbELHtrIk8hfhMQ94Vgo
+         OhBhC+E4Xgh8xt1oRBEuNDTpgyEtBVEqCRBN4AFyGuVUksRNyp26M69nK0LvfeFR1bKW
+         xcLw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=VRRcrBgE;
+       spf=pass (google.com: domain of chandrameenamohan@gmail.com designates
+ 209.85.220.41 as permitted sender) smtp.mailfrom=chandrameenamohan@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <chandrameenamohan@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com.
+ [209.85.220.41])
+        by mx.google.com with SMTPS id
+ 41be03b00d2f7-b54ff3e4ac3sor5404287a12.4.2025.09.21.01.49.36
+        for <demot0300@gmail.com>
+        (Google Transport Security);
+        Sun, 21 Sep 2025 01:49:36 -0700 (PDT)
+Received-SPF: pass (google.com: domain of chandrameenamohan@gmail.com
+ designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=VRRcrBgE;
+       spf=pass (google.com: domain of chandrameenamohan@gmail.com designates
+ 209.85.220.41 as permitted sender) smtp.mailfrom=chandrameenamohan@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1758444576; x=1759049376; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=GU1x+Il1+avrkzyAd53DGqD/7cFtBvsyYy6jI7Kwdb4=;
+        b=VRRcrBgEWorHq0OVhsNYrdbOecNaUARi3iwm+5f8+QelF7fH4xwzVQv3eA+RqfIu6O
+         j47AGAnfOP/+sCyqBOu0s/0GziKNOobUnN1m+/OT4zta8lxVkeeUmpP3bckXE8tGELLE
+         w8kOBALOu25EElbkHsB0F3YGXdzaj0TXbTRMBH1z0XWRadHpbKUlLaaOUfZLcsF0kLNW
+         jAfHVAjNKz2xwqNzfnieIs51I4VtUhdOQGWbfyerQXITCwIgM87ne999mhkGHfyy0Qo6
+         e0k4NBVghHDcwI29Q7f20TFT+tXYoZ+vQhQkJMQkAB1DU6LBYc59GDtJAMxZXebF5sMz
+         a/GQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1758444576; x=1759049376;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=GU1x+Il1+avrkzyAd53DGqD/7cFtBvsyYy6jI7Kwdb4=;
+        b=bQILcbOn1dGJHLMp5O1W8K7Fj0KfTI8IVGpQnU/a2hLxc1bHP9U9ZfmmWnjRZKJHTJ
+         K938dqiH5fLJVdyR7kBNmSGVNDRvdgK7TKcR2tELe8gSic+Np/h1CQ3nD7+x/xnl1yom
+         AUe8ZVPaBEdjrS6c9mm0lIKxrCZzqfFbCl+s+lcWQpsXW35edWpmwDktnqHrFp8c/KJq
+         XcRYyqqq1WP8IngrSi6qqKZFaWqgSM39+44gSCzoQgqpEiTy+FkLy9Et4MvONTEez6yU
+         pvejnay+X/l9P3SujZYkqcisQD4imOWVKYaLt6bkvQqb1zNhIv0uPeorePPB06WuoLB0
+         lslQ==
+X-Gm-Message-State: AOJu0Yx4ITeAgxLrpFXoPRE2weSZPfG4B8AO903ztqwl/PW7MfMv874a
+	fnUKAzPx6RfuvqIduWG2gWu4QCYsCNzVT9dIFWxzBDx7m9HzQgi/jUA5B7NMpSowVBkGNQrPMh+
+	VBzCFQ9kzuGZZCeYZdCw5w02cGgfiX10JAYa0
+X-Gm-Gg: ASbGncuuD/sU7UT5B8oJN0DZEfm49sDvHlCjZXsY5lIVjym0IBQ8HNKEZ9E73CRP+ra
+	shBIhSRdnxoLNkFzPJxHxzQqLeq2vRKPHDwolKrXPvjQElhilbwahpC+r9UfDlscHuEIQRqV2LS
+	iT0JMDReADYzzRci+vtElBwstK93ODw0zSphSVrWs8S4tEonfTgbbZVO0kZkcNW1Ea8cv7q2CHp
+	0V2kfnub//hNHp5i3s6ccwHmKR7OQhJuAD8EN3qimshALqNMquEeko=
+X-Google-Smtp-Source: 
+ AGHT+IFF30rrCSfA3zHn9XmIgt8QjRY7UHJ0ok39jDw3ZsVv7SLY3JXkDBVx0DaVeSHbUQYo7QijFspu1U2mx6MNUzc=
+X-Received: by 2002:a17:90b:3d4d:b0:327:b2a1:2964 with SMTP id
+ 98e67ed59e1d1-33097ffc62amr13031056a91.15.1758444576102; Sun, 21 Sep 2025
+ 01:49:36 -0700 (PDT)
+MIME-Version: 1.0
+From: Chandra Mohan <chandrameenamohan@gmail.com>
+Date: Sun, 21 Sep 2025 14:19:25 +0530
+X-Gm-Features: AS18NWBkLM-VFpZOfc-hHhRSCP6WQx6QWSlCNY8kDP4GcCqRqCiTS6iB9q7-osQ
+Message-ID: 
+ <CAFK8JP8DFqyDqj68zggCJ1vCZXc1nKQFV=xAEEqULXxWGo9O8g@mail.gmail.com>
+Subject: Testing from Chandra Pitch
+To: demot0300@gmail.com
+Content-Type: multipart/alternative; boundary="00000000000050dcd5063f4bc8b6"
+
+--00000000000050dcd5063f4bc8b6
+Content-Type: text/plain; charset="UTF-8"
+
+Hello Hello
+
+-- 
+OIIIIIIIO <https://twitter.com/hashtag/OIIIIIIIO?src=hashtag_click>
+CM
+
+--00000000000050dcd5063f4bc8b6
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div>Hello Hello=C2=A0</div><div><br></div><span class=3D"=
+gmail_signature_prefix">-- </span><br><div dir=3D"ltr" class=3D"gmail_signa=
+ture" data-smartmail=3D"gmail_signature"><div dir=3D"ltr"><div><div dir=3D"=
+ltr"><a href=3D"https://twitter.com/hashtag/OIIIIIIIO?src=3Dhashtag_click" =
+dir=3D"ltr" style=3D"background-color:rgb(245,248,250);color:rgb(27,149,224=
+);font-stretch:inherit;font-size:15px;line-height:1.3125;font-family:system=
+-ui,-apple-system,system-ui,&quot;Segoe UI&quot;,Roboto,Ubuntu,&quot;Helvet=
+ica Neue&quot;,sans-serif;list-style:none;margin:0px;border:0px solid black=
+;display:inline;padding:0px;white-space:pre-wrap;min-width:0px;outline-styl=
+e:none" target=3D"_blank">OIIIIIIIO</a><br></div><div dir=3D"ltr">CM</div><=
+/div></div></div></div>
+
+--00000000000050dcd5063f4bc8b6--

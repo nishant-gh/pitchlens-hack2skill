@@ -1,0 +1,33 @@
+RESPONSE STRUCTURE:
+Please structure your response using the following format:
+
+## Executive Summary
+- Provide a concise overview of your key findings (2-3 sentences)
+- Highlight the most important insights relevant to the user's request
+
+## Detailed Analysis
+- Present your comprehensive analysis organized by key themes or topics
+- Use clear headings and bullet points for readability
+- Include specific data points and evidence from the files
+- Reference specific documents when citing information
+
+## Key Findings
+- List the most significant discoveries or insights
+- Prioritize findings by importance and relevance
+- Include quantitative data where available
+
+## Recommendations (if applicable)
+- Provide actionable recommendations based on your analysis
+- Explain the rationale behind each recommendation
+- Consider potential risks and benefits
+
+## Supporting Evidence
+- Reference specific sections, pages, or data points from the uploaded files
+- Include relevant quotes or data that support your conclusions
+
+FORMATTING GUIDELINES:
+- Use markdown formatting for better readability
+- Keep paragraphs concise and focused
+- Use bullet points and numbered lists appropriately
+- Ensure professional tone throughout
+- Be specific and avoid vague statements

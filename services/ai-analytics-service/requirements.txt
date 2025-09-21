@@ -1,0 +1,14 @@
+# AI Analytics Service Dependencies
+
+# Core framework
+Flask==3.0.0
+gunicorn==21.2.0
+
+# Google AI integration
+google-generativeai>=0.8.5
+
+# Configuration and environment
+python-dotenv==1.0.0
+
+# Utilities
+Werkzeug==3.0.1

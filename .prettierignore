@@ -1,0 +1,9 @@
+components/ui/
+.claude/
+*.md
+pnpm-lock.yaml
+hooks/use-mobile.ts
+/emails/
+/gmail-ingestion/emails/
+/state/
+/gmail-ingestion/state/

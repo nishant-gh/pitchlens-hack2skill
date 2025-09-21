@@ -1,0 +1,314 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@source '../node_modules/streamdown/dist/index.js';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --gradient-blue: oklch(0.78 0.15 245);
+  --gradient-pink: oklch(0.86 0.17 350);
+  --gradient-orange: oklch(0.9 0.16 55);
+  /* Status tokens (explicit OKLCH) */
+  --success: oklch(0.72 0.18 145);
+  --success-foreground: oklch(0.145 0 0);
+  --warning: oklch(0.78 0.19 70);
+  --warning-foreground: oklch(0.145 0 0);
+  --info: oklch(0.65 0.12 240);
+  --info-foreground: oklch(0.145 0 0);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --gradient-blue: oklch(0.52 0.12 245);
+  --gradient-pink: oklch(0.58 0.13 350);
+  --gradient-orange: oklch(0.62 0.14 55);
+  /* Status tokens (explicit OKLCH) - dark */
+  --success: oklch(0.75 0.16 145);
+  --success-foreground: oklch(0.985 0 0);
+  --warning: oklch(0.74 0.18 70);
+  --warning-foreground: oklch(0.985 0 0);
+  --info: oklch(0.75 0.12 240);
+  --info-foreground: oklch(0.985 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .analyst-gradient {
+    background: linear-gradient(
+      180deg,
+      color-mix(in oklch, var(--muted) 65%, var(--background)) 0%,
+      var(--background) 60%
+    );
+  }
+
+  .portfolio-gradient {
+    background:
+      radial-gradient(
+        circle at 12% 18%,
+        color-mix(in oklch, var(--background) 70%, var(--gradient-blue)) 0%,
+        transparent 55%
+      ),
+      radial-gradient(
+        circle at 85% 22%,
+        color-mix(in oklch, var(--background) 68%, var(--gradient-pink)) 0%,
+        transparent 60%
+      ),
+      radial-gradient(
+        circle at 50% 88%,
+        color-mix(in oklch, var(--background) 72%, var(--gradient-orange)) 0%,
+        transparent 62%
+      ),
+      linear-gradient(
+        180deg,
+        color-mix(in oklch, var(--background) 96%, var(--muted)) 0%,
+        color-mix(in oklch, var(--background) 98%, transparent) 60%,
+        var(--background) 100%
+      );
+  }
+
+  .surface-card {
+    background: color-mix(in oklch, var(--card) 92%, var(--background));
+  }
+
+  .surface-card-soft {
+    background: color-mix(in oklch, var(--card) 96%, transparent);
+  }
+
+  .surface-card-strong {
+    background: color-mix(in oklch, var(--card) 88%, var(--background));
+  }
+
+  .surface-card-interactive {
+    background: color-mix(in oklch, var(--card) 92%, var(--background));
+    transition:
+      background 0.2s ease,
+      border-color 0.2s ease,
+      transform 0.2s ease;
+  }
+
+  .surface-card-interactive:hover {
+    background: color-mix(in oklch, var(--card) 86%, var(--background));
+    border-color: color-mix(in oklch, var(--primary) 50%, transparent);
+  }
+
+  .company-row {
+    transition:
+      background 0.24s ease,
+      border-color 0.24s ease,
+      transform 0.24s ease;
+  }
+
+  .company-row td {
+    transition: color 0.24s ease;
+  }
+
+  .company-row:hover {
+    background: color-mix(in oklch, var(--background) 84%, var(--gradient-blue));
+    border-color: color-mix(in oklch, var(--primary) 45%, transparent);
+    transform: translateY(-1px);
+  }
+
+  .company-row:hover td {
+    color: color-mix(in oklch, var(--foreground) 90%, var(--primary-foreground));
+  }
+
+  .company-row:hover td .text-subtle {
+    color: color-mix(in oklch, var(--foreground) 70%, var(--primary-foreground));
+  }
+
+  .company-row:hover td .text-foreground {
+    color: color-mix(in oklch, var(--foreground) 95%, var(--primary-foreground));
+  }
+
+  .company-row:hover .company-status {
+    border-color: color-mix(in oklch, var(--primary) 40%, transparent);
+    background: color-mix(in oklch, var(--background) 75%, var(--primary));
+    color: color-mix(in oklch, var(--primary-foreground) 90%, var(--foreground));
+  }
+
+  .border-subtle {
+    border-color: color-mix(in oklch, var(--foreground) 12%, transparent);
+  }
+
+  .border-subtle-strong {
+    border-color: color-mix(in oklch, var(--foreground) 20%, transparent);
+  }
+
+  .text-subtle {
+    color: color-mix(in oklch, var(--foreground) 45%, var(--muted-foreground));
+  }
+
+  .text-subtle-strong {
+    color: color-mix(in oklch, var(--foreground) 65%, var(--muted-foreground));
+  }
+
+  .tone-positive {
+    color: color-mix(in oklch, var(--success) 85%, var(--foreground));
+  }
+
+  .tone-progress {
+    color: color-mix(in oklch, var(--primary) 75%, var(--foreground));
+  }
+
+  .tone-caution {
+    color: color-mix(in oklch, var(--warning) 80%, var(--foreground));
+  }
+
+  .tone-negative {
+    color: color-mix(in oklch, var(--destructive) 78%, var(--foreground));
+  }
+
+  .surface-primary-soft {
+    background: color-mix(in oklch, var(--primary) 12%, transparent);
+  }
+
+  .drop-zone {
+    border-color: var(--border);
+  }
+
+  .drop-zone--active {
+    border-color: var(--primary);
+    background: color-mix(in oklch, var(--primary) 6%, transparent);
+  }
+  .text-success {
+    color: var(--success);
+  }
+
+  .text-warning {
+    color: var(--warning);
+  }
+
+  .text-info {
+    color: var(--info);
+  }
+
+  .text-destructive {
+    color: var(--destructive);
+  }
+
+  .surface-success {
+    background: color-mix(in oklch, var(--success) 16%, var(--background));
+    color: var(--success-foreground);
+  }
+
+  .surface-info {
+    background: color-mix(in oklch, var(--info) 14%, var(--background));
+    color: var(--info-foreground);
+  }
+
+  .surface-warning {
+    background: color-mix(in oklch, var(--warning) 14%, var(--background));
+    color: var(--warning-foreground);
+  }
+
+  .surface-destructive {
+    background: color-mix(in oklch, var(--destructive) 12%, var(--background));
+    color: var(--primary-foreground);
+  }
+
+  .surface-accent {
+    background: color-mix(in oklch, var(--accent) 24%, var(--background));
+    color: var(--accent-foreground);
+  }
+}

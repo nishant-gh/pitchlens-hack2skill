@@ -1,0 +1,18 @@
+{
+  "subject": "Pitch Deck from Company A",
+  "from": "Chandra Mohan <chandrameenamohan@gmail.com>",
+  "to": "demot0300@gmail.com",
+  "message_id": "<CAFK8JP_3kuyp6ykKSywVAQRE=uQV_X535iH2HbTr+pBSuupUwA@mail.gmail.com>",
+  "date": "2025-09-21T14:22:17+05:30",
+  "attachments": [
+    {
+      "filename": "Sia - DSA-Pitch deck_V1-INR.pdf",
+      "content_type": "application/pdf",
+      "size": 1787306
+    }
+  ],
+  "eml_file": "./emails/2025-09-21/5.eml",
+  "saved_attachments": [
+    "./attachments/2025-09-21/5_Sia - DSA-Pitch deck_V1-INR.pdf"
+  ]
+}

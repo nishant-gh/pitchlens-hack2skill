@@ -1,0 +1,6 @@
+- This project uses pnpm
+- Use pnpm build and pnpm lint to verify changes
+- There's no need to run pnpm dev
+- Run pnpm format:check to check formatting
+- Run pnpm format:write to fix formatting
+- Always use CSS variables based colors

@@ -1,0 +1,193 @@
+Delivered-To: demot0300@gmail.com
+Received: by 2002:a05:7110:1016:b0:272:c463:749f with SMTP id
+ y22csp1062232gey;
+        Sun, 21 Sep 2025 01:35:37 -0700 (PDT)
+X-Received: by 2002:a05:620a:7104:b0:802:d9eb:fbb4 with SMTP id
+ af79cd13be357-83ba2e7e8f5mr924848385a.10.1758443737320;
+        Sun, 21 Sep 2025 01:35:37 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1758443737; cv=none;
+        d=google.com; s=arc-20240605;
+        b=XczOX6PVgOw8cYxTEJwXYWAnwUQnxQYPcfsLGQg3ivv3uciyVLwTDhiPRYHRK74obl
+         Q6I/jc873N8TITGQfoPtxREZd+cAjbJ5hTXjwr9QwZgX/os7VsXAcVlWAru+xvTsHCZr
+         9iLsOOAPrjy0joj70AKBe/KkTAVSELYBb48kwpzojLFaLJMYiQK+q9V77Ba3dtj4vd/W
+         5nNrUbuBYr2y060490eqCMrPxbjQz6fl76c/nI56+tWTek9+uXOpXPRLz77Uoc18BZiE
+         cgsFBRMwrAaTYsH2Hk4kRoWMPq04lhJTGs2XVuLdeK2C+FFxQ6SgM5qFW7/iMf6SvKnL
+         v5Jw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20240605;
+        h=to:from:subject:message-id:feedback-id:date:mime-version
+         :dkim-signature;
+        bh=IaH6+A8/uXVu8t+WkKztTO1tRG+EXAQ2mHvScd+OB4A=;
+        fh=iLk15BYLKXqw52SezoikHyROp/6mB7fM9uUDq9kdInk=;
+        b=UbKLpURqAGMfmHDJoq/x6WFwztBhVoi/IfA1z48wThzvfVJu6z2YsDUTQsE7JDRqPU
+         jiQIOKEjfon9aGXmQRQ15KJOybHB6xQVDfpa5Ps1DfiB5N3nUQlsa3J4qiG44k/sT338
+         D+ObXwOmPTOxGvRTMK692+oz9ycoHCTVojBwaXD1FReCFNzJYd9Z4nBHuUM0YaKNzIoF
+         gBsKkFPbtoBiyu+jPDuwiXDVWpDZA4XKWRKhnEJaqSLjthlCX12V0ETZsKAF/KM3M8/r
+         S1v5C98c20OkVGpf6dROt+Fxtf5ZfUW86Cd3S3/NYqXl2ZCUGl+co9v+trwD70GYKr1E
+         RlxQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@accounts.google.com header.s=20230601
+ header.b=USQTDGa7;
+       spf=pass (google.com: domain of
+ 32ljpaagtcduef-i5gcp133flekj.7ff7c5.3fd45dfkrurr7d19c.3fd@gaia.bounces.google.com
+ designates 209.85.220.73 as permitted sender)
+ smtp.mailfrom=32LjPaAgTCdUEF-I5GCP133FLEKJ.7FF7C5.3FD45DFKRURR7D19C.3FD@gaia.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=accounts.google.com;
+       dara=pass header.i=@gmail.com
+Return-Path: 
+ <32LjPaAgTCdUEF-I5GCP133FLEKJ.7FF7C5.3FD45DFKRURR7D19C.3FD@gaia.bounces.google.com>
+Received: from mail-sor-f73.google.com (mail-sor-f73.google.com.
+ [209.85.220.73])
+        by mx.google.com with SMTPS id
+ af79cd13be357-8363066c2d4sor494810485a.10.2025.09.21.01.35.36
+        for <demot0300@gmail.com>
+        (Google Transport Security);
+        Sun, 21 Sep 2025 01:35:37 -0700 (PDT)
+Received-SPF: pass (google.com: domain of
+ 32ljpaagtcduef-i5gcp133flekj.7ff7c5.3fd45dfkrurr7d19c.3fd@gaia.bounces.google.com
+ designates 209.85.220.73 as permitted sender) client-ip=209.85.220.73;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@accounts.google.com header.s=20230601
+ header.b=USQTDGa7;
+       spf=pass (google.com: domain of
+ 32ljpaagtcduef-i5gcp133flekj.7ff7c5.3fd45dfkrurr7d19c.3fd@gaia.bounces.google.com
+ designates 209.85.220.73 as permitted sender)
+ smtp.mailfrom=32LjPaAgTCdUEF-I5GCP133FLEKJ.7FF7C5.3FD45DFKRURR7D19C.3FD@gaia.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=accounts.google.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=accounts.google.com; s=20230601; t=1758443736; x=1759048536;
+ dara=google.com;
+        h=to:from:subject:message-id:feedback-id:date:mime-version:from:to:cc
+         :subject:date:message-id:reply-to;
+        bh=IaH6+A8/uXVu8t+WkKztTO1tRG+EXAQ2mHvScd+OB4A=;
+        b=USQTDGa774enOjNbiq0044EXZeMBBz8c94qNYGLCF86CzYu+DIDwVJ/eQrX8FnwR8e
+         0ryDV9KcwoJxbDJm7PAI+p/fNOMDPrxcnmhVrLUabshf9qzo+Qev+poWQBNarpaM+XMP
+         GhLIPdGJXeXbXT/OBbOt1cJSuwfmObgueV+O3ESFdIhDLTViPo09IjlhIEGqlHrFWWX6
+         VUnDhSeZwpBTZ8oMibp+vADSeTkfgwCY6fn0YDyyxyo++Ytw5gTf3rqZb2upGWw5hpWa
+         28XgNLazjxgyocC6ThrFkYDdcpgbIHjapfTMiZySqXmjPa6q6jaZC7hn3mY2Cfd/7Jhp
+         n+iA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1758443736; x=1759048536;
+        h=to:from:subject:message-id:feedback-id:date:mime-version
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=IaH6+A8/uXVu8t+WkKztTO1tRG+EXAQ2mHvScd+OB4A=;
+        b=n/on6qYqFO7h9INRQjvaSKBA5MXr4IptI5PDU8XLVRkTGtIVmfxa3H9jqwG9D2LG4c
+         bOwCch5QcwXMTI6+gbf/8qDcSv11x/7UWU/PKWyecLSkSRCh2xZQ17nvuH/yOKr5foNY
+         DDVm88B8aUqaKrMvXhNW5wdxIT04BAcAcjWiMRAUvB0gpi/YU0ii6HKlZzbzzfJiWGGD
+         n+YS6PJm98hTfdeCTkUIcjIbVYogbf18rc2RLx+POafhyqXeH6+pl7DNgPLdLjqaK/21
+         w0jUmrdOXJgbKC1+PMuHjNiFOp8AY2wY8I3cSMLd2yPr88lARm+037Bm/n9JxjGRnyvT
+         jw1g==
+X-Gm-Message-State: AOJu0YzGGeOVHH3G6fi/FQUk3JaAp/AbxWc4Iaw5PNqCoMG6wD3t07UR
+	EK6ZW5qwGqp73SUzB/OJ0tPKOCe6JTXCSlPxA/PYALuzzJ+xWgSWHVvnE0eHgkksqB9Gc59Htgh
+	+fkPlb0N67sNMqaOg+O6jil8xvIaJoq/geQkJT/M=
+X-Google-Smtp-Source: 
+ AGHT+IHA3YuNk623HbkukjcyJb2yHSupp//C2WdxxO1ZtGUmxWKKtmv76ZS4CC3i6uifFIaJHKNvtRXU9r3vB0aYcdu71A==
+MIME-Version: 1.0
+X-Received: by 2002:a05:620a:440a:b0:849:74d9:8d7a with SMTP id
+ af79cd13be357-84974d98e74mr19950985a.60.1758443736007; Sun, 21 Sep 2025
+ 01:35:36 -0700 (PDT)
+Date: Sun, 21 Sep 2025 08:35:35 GMT
+X-Account-Notification-Type: 249
+Feedback-ID: 249:account-notifier
+X-Notifications: f92c1fda90da0000
+X-Notifications-Bounce-Info: 
+ AWoTSIFwsj3pj1RCCRWFmcCT2QlW5S1A5hjlIVZ4lS9uXQaMaEneh721EUeG4Ov6iGkJcrgsthzKucQZJhhBlyNu9h_jerGgc_Kjd_YIKvGYiG1cArOZc-i-QYN747uZFxpUU7GapsSwuB58F8DmNlIf6uKAbIJ0XrtHAPt1HqZNTRNPV_4hkBlc6Dzlc8xUrVq5IsOnljye5t0nNjAwNjA0MDQxNTM1NTk2OTMzMg
+Message-ID: <222Sha_-XdRNmAu3IzpjAQ@notifications.google.com>
+Subject: Security alert
+From: Google <no-reply@accounts.google.com>
+To: demot0300@gmail.com
+Content-Type: multipart/alternative; boundary="0000000000003e05db063f4b96cb"
+
+--0000000000003e05db063f4b96cb
+Content-Type: text/plain; charset="UTF-8"; format=flowed; delsp=yes
+Content-Transfer-Encoding: base64
+
+W2ltYWdlOiBHb29nbGVdDQpQaG9uZSBudW1iZXIgYWRkZWQgZm9yIDItU3RlcCBWZXJpZmljYXRp
+b24NCg0KDQpkZW1vdDAzMDBAZ21haWwuY29tDQpDb2RlcyB0byBzaWduIGluIHRvIHlvdXIgYWNj
+b3VudCBub3cgZ28gdG8gYSBuZXcgcGhvbmUgbnVtYmVyLiBJZiB5b3UNCmRpZG4ndCBhZGQgdGhp
+cyBudW1iZXIsIHNvbWVvbmUgbWlnaHQgYmUgdXNpbmcgeW91ciBhY2NvdW50LiBDaGVjayBhbmQN
+CnNlY3VyZSB5b3VyIGFjY291bnQgbm93Lg0KQ2hlY2sgYWN0aXZpdHkNCjxodHRwczovL2FjY291
+bnRzLmdvb2dsZS5jb20vQWNjb3VudENob29zZXI/RW1haWw9ZGVtb3QwMzAwQGdtYWlsLmNvbSZj
+b250aW51ZT1odHRwczovL215YWNjb3VudC5nb29nbGUuY29tL2FsZXJ0L250LzE3NTg0NDM3MzUy
+OTQ/cmZuJTNEMjQ5JTI2cmZuYyUzRDElMjZlaWQlM0Q2NTU2NDgwNTMxOTMyNDc5NzgxJTI2ZXQl
+M0QwPg0KWW91IGNhbiBhbHNvIHNlZSBzZWN1cml0eSBhY3Rpdml0eSBhdA0KaHR0cHM6Ly9teWFj
+Y291bnQuZ29vZ2xlLmNvbS9ub3RpZmljYXRpb25zDQpZb3UgcmVjZWl2ZWQgdGhpcyBlbWFpbCB0
+byBsZXQgeW91IGtub3cgYWJvdXQgaW1wb3J0YW50IGNoYW5nZXMgdG8geW91cg0KR29vZ2xlIEFj
+Y291bnQgYW5kIHNlcnZpY2VzLg0KwqkgMjAyNSBHb29nbGUgTExDLCAxNjAwIEFtcGhpdGhlYXRy
+ZSBQYXJrd2F5LCBNb3VudGFpbiBWaWV3LCBDQSA5NDA0MywgVVNBDQo=
+--0000000000003e05db063f4b96cb
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html lang=3D"en"><head><meta name=3D"format-detection" cont=
+ent=3D"email=3Dno"/><meta name=3D"format-detection" content=3D"date=3Dno"/>=
+<style nonce=3D"7uOr2eKgmlYsnJz1kYD33Q">.awl a {color: #FFFFFF; text-decora=
+tion: none;} .abml a {color: #000000; font-family: Roboto-Medium,Helvetica,=
+Arial,sans-serif; font-weight: bold; text-decoration: none;} .adgl a {color=
+: rgba(0, 0, 0, 0.87); text-decoration: none;} .afal a {color: #b0b0b0; tex=
+t-decoration: none;} @media screen and (min-width: 600px) {.v2sp {padding: =
+6px 30px 0px;} .v2rsp {padding: 0px 10px;}} @media screen and (min-width: 6=
+00px) {.mdv2rw {padding: 40px 40px;}} </style><link href=3D"//fonts.googlea=
+pis.com/css?family=3DGoogle+Sans" rel=3D"stylesheet" type=3D"text/css" nonc=
+e=3D"7uOr2eKgmlYsnJz1kYD33Q"/></head><body style=3D"margin: 0; padding: 0;"=
+ bgcolor=3D"#FFFFFF"><table width=3D"100%" height=3D"100%" style=3D"min-wid=
+th: 348px;" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" lang=3D"en"><t=
+r height=3D"32" style=3D"height: 32px;"><td></td></tr><tr align=3D"center">=
+<td><div itemscope itemtype=3D"//schema.org/EmailMessage"><div itemprop=3D"=
+action" itemscope itemtype=3D"//schema.org/ViewAction"><link itemprop=3D"ur=
+l" href=3D"https://accounts.google.com/AccountChooser?Email=3Ddemot0300@gma=
+il.com&amp;continue=3Dhttps://myaccount.google.com/alert/nt/1758443735294?r=
+fn%3D249%26rfnc%3D1%26eid%3D6556480531932479781%26et%3D0"/><meta itemprop=
+=3D"name" content=3D"Review Activity"/></div></div><table border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" style=3D"padding-bottom: 20px; max-width: 5=
+16px; min-width: 220px;"><tr><td width=3D"8" style=3D"width: 8px;"></td><td=
+><div style=3D"border-style: solid; border-width: thin; border-color:#dadce=
+0; border-radius: 8px; padding: 40px 20px;" align=3D"center" class=3D"mdv2r=
+w"><img src=3D"https://www.gstatic.com/images/branding/googlelogo/2x/google=
+logo_color_74x24dp.png" width=3D"74" height=3D"24" aria-hidden=3D"true" sty=
+le=3D"margin-bottom: 16px;" alt=3D"Google"><div style=3D"font-family: &#39;=
+Google Sans&#39;,Roboto,RobotoDraft,Helvetica,Arial,sans-serif;border-botto=
+m: thin solid #dadce0; color: rgba(0,0,0,0.87); line-height: 32px; padding-=
+bottom: 24px;text-align: center; word-break: break-word;"><div style=3D"fon=
+t-size: 24px;">Phone number added for 2-Step Verification </div><table alig=
+n=3D"center" style=3D"margin-top:8px;"><tr style=3D"line-height: normal;"><=
+td align=3D"right" style=3D"padding-right:8px;"><img width=3D"20" height=3D=
+"20" style=3D"width: 20px; height: 20px; vertical-align: sub; border-radius=
+: 50%;;" src=3D"https://lh3.googleusercontent.com/a/ACg8ocL3_QwDxb_LRZOx_Cp=
+XRp8nLhNgiJ5zXz4mHAtqfrsPxDeiTA=3Ds96-c" alt=3D""></td><td><a style=3D"font=
+-family: &#39;Google Sans&#39;,Roboto,RobotoDraft,Helvetica,Arial,sans-seri=
+f;color: rgba(0,0,0,0.87); font-size: 14px; line-height: 20px;">demot0300@g=
+mail.com</a></td></tr></table> </div><div style=3D"font-family: Roboto-Regu=
+lar,Helvetica,Arial,sans-serif; font-size: 14px; color: rgba(0,0,0,0.87); l=
+ine-height: 20px;padding-top: 20px; text-align: left;">Codes to sign in to =
+your account now go to a new phone number. If you didn't add this number, s=
+omeone might be using your account. Check and secure your account now.<div =
+style=3D"padding-top: 32px; text-align: center;"><a href=3D"https://account=
+s.google.com/AccountChooser?Email=3Ddemot0300@gmail.com&amp;continue=3Dhttp=
+s://myaccount.google.com/alert/nt/1758443735294?rfn%3D249%26rfnc%3D1%26eid%=
+3D6556480531932479781%26et%3D0" target=3D"_blank" link-id=3D"main-button-li=
+nk" style=3D"font-family: &#39;Google Sans Flex&#39;,&#39;Google Sans Text&=
+#39;,&#39;Google Sans&#39;,&#39;Noto Sans&#39;,Arial,Helvetica,sans-serif; =
+line-height: 16px; color: #ffffff; font-weight: 500; text-decoration: none;=
+ font-size: 14px;display:inline-block;padding: 12px 24px;background-color: =
+#0b57d0; border-radius: 9999px; min-width: 64px;">Check activity</a></div><=
+/div><div style=3D"padding-top: 20px; font-size: 12px; line-height: 16px; c=
+olor: #5f6368; letter-spacing: 0.3px; text-align: center">You can also see =
+security activity at<br><a style=3D"color: rgba(0, 0, 0, 0.87);text-decorat=
+ion: inherit;">https://myaccount.google.com/notifications</a></div></div><d=
+iv style=3D"text-align: left;"><div style=3D"font-family: Roboto-Regular,He=
+lvetica,Arial,sans-serif;color: rgba(0,0,0,0.54); font-size: 11px; line-hei=
+ght: 18px; padding-top: 12px; text-align: center;"><div>You received this e=
+mail to let you know about important changes to your Google Account and ser=
+vices.</div><div style=3D"direction: ltr;">&copy; 2025 Google LLC, <a class=
+=3D"afal" style=3D"font-family: Roboto-Regular,Helvetica,Arial,sans-serif;c=
+olor: rgba(0,0,0,0.54); font-size: 11px; line-height: 18px; padding-top: 12=
+px; text-align: center;">1600 Amphitheatre Parkway, Mountain View, CA 94043=
+, USA</a></div></div></div></td><td width=3D"8" style=3D"width: 8px;"></td>=
+</tr></table></td></tr><tr height=3D"32" style=3D"height: 32px;"><td></td><=
+/tr></table></body></html>
+--0000000000003e05db063f4b96cb--
